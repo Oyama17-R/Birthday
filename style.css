@@ -1,0 +1,295 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  height: 100vh;
+  overflow: hidden;
+
+  background: linear-gradient(-45deg,
+      #ff9a9e,
+      #fad0c4,
+      #fbc2eb,
+      #a6c1ee);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+/* Question Box */
+.question-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(85vw, 340px);
+  /* diperkecil */
+  max-width: 85%;
+  background: #ffffff;
+  padding: clamp(16px, 3vw, 22px);
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  animation: pop 0.5s ease;
+}
+
+
+
+@keyframes pop {
+  from {
+    transform: scale(0.5) translate(-50%, -50%);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1) translate(-50%, -50%);
+    opacity: 1;
+  }
+}
+
+.buttons button {
+  margin: 0 8px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 20px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.buttons button:first-child {
+  background: #ff4d6d;
+  color: white;
+}
+
+.buttons button:last-child {
+  background: #ddd;
+}
+
+/* Main Page */
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.9);
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.photo-frame {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid #ff4d6d;
+  margin-bottom: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+h1 {
+  color: #ff4d6d;
+  margin: 5px 0;
+}
+
+h2 {
+  margin: 5px 0 15px;
+}
+
+.card {
+  background: #fff0f3;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  min-height: 100px;
+  width: 80%;
+  max-width: 400px;
+}
+
+.container button {
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Question Box */
+.question-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.question-box p {
+  font-size: clamp(15px, 3.5vw, 18px);
+  margin-bottom: 16px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.buttons button {
+  padding: 9px 14px;
+  border-radius: 18px;
+  font-size: clamp(13px, 3vw, 15px);
+}
+
+
+
+.buttons button:first-child {
+  background: #ff4d6d;
+  color: white;
+}
+
+.buttons button:last-child {
+  background: #ddd;
+}
+
+/* Main Page */
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+h1 {
+  color: #ff4d6d;
+}
+
+.subtitle {
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #fff0f3;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  min-height: 100px;
+  width: 80%;
+  max-width: 400px;
+}
+
+.container button {
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+#message p {
+  margin: 10px 0;
+}
+
+#nextBtn {
+  margin-top: 10px;
+}
+
+.heart {
+  position: fixed;
+  top: -10px;
+  font-size: 20px;
+  animation: fall linear;
+  z-index: 0;
+}
+
+.heart,
+.cake {
+  position: fixed;
+  top: -20px;
+  font-size: 22px;
+  animation: fall linear;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.cake {
+  font-size: 24px;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 1s ease;
+}
+
+.fade-out {
+  opacity: 0;
+}
+
+.fade-in {
+  opacity: 1;
+}

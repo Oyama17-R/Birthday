@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday ❤️</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- POPUP PERTANYAAN -->
+    <div id="questionBox" class="question-box">
+        <p>🎂 Hari ini Kamu ulang tahun? 🎉</p>
+        <div class="buttons">
+            <button onclick="goToMain()">Iya dong 😍</button>
+            <button onclick="moveBox()">Nggak 🙈</button>
+        </div>
+    </div>
+
+    <!-- HALAMAN UTAMA -->
+    <div id="mainPage" class="container hidden">
+
+        <div class="photo-frame">
+            <img id="photoSlide" src="2.jpg" alt="Foto Pacar" />
+        </div>
+
+
+        <h1>🎉 Selamat Ulang Tahun</h1>
+        <h2 id="namaBesar">Sayang ❤️</h2>
+
+        <p class="subtitle">
+            Semoga hari ini penuh kebahagiaan dan senyuman ✨
+        </p>
+
+        <div class="card">
+            <div id="message"></div>
+        </div>
+
+        <button id="messageBtn" onclick="showAllMessages()">
+            Buka Pesan Cinta 💌
+        </button>
+
+        <!-- MUSIK -->
+        <audio id="bgm" src="HIVI! - Remaja (Official Lyric Video) - HIVI!.mp3" loop></audio>
+
+        <!-- SCRIPT -->
+        <script src="script.js"></script>
+</body>
+
+</html>
